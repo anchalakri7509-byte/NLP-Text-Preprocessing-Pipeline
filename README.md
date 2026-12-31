@@ -1,4 +1,4 @@
-# NLP Internship — Task 01: Text Preprocessing
+# Text Preprocessing
 
 This repository contains a Jupyter Notebook demonstrating a reusable text preprocessing pipeline for messy English text.
 
